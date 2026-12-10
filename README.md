@@ -19,4 +19,4 @@ The source code is private.
 ![Mobile](preview-mobile.jpg)
 
 ## Credit
-Adapted by Zyberlane. Inspired by Gireesh Kumar Reddy. Jules Marran is a fictional designer and an independent portfolio concept, not a real person or client commission.
+Adapted by Zyberlane. Inspired by Gireesh Kumar Reddy. Jules Marran is a fictional designer and an independent portfolio project, not a real person or client commission.
